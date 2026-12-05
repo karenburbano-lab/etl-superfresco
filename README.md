@@ -43,6 +43,7 @@ Alternativa moderna y mas rapida: [uv](https://docs.astral.sh/uv/). Los pasos
 El resultado queda en `salida/ingreso_por_categoria.csv`.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 Karen Alejandra Burbano Jimenez
 =======
 José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
@@ -50,3 +51,11 @@ José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
 Luis Esteban Ordoñez Erazo
 >>>>>>> eeff0a89ce2283661d41592a83d1637a4316788d
 Karen Alejandra Burbano Jimenez
+=======
+José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
+
+Luis Esteban Ordoñez Erazo
+
+Edwar Gutierrez America 4 cali 0
+---------
+>>>>>>> c3da8572981cf05b2314b98540df1874db66a703

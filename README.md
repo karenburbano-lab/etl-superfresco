@@ -1,4 +1,5 @@
 # ETL SuperFresco
+Estud: Juan Camilo Otero
 # CARLOS DUVAN MUÑOZ CANO
 Pipeline ETL de ejemplo en Python para el Modulo 3 (Bases de Datos
 Estructuradas y No Estructuradas). Lee las ventas de SuperFresco desde un CSV,

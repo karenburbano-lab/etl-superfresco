@@ -45,3 +45,5 @@ El resultado queda en `salida/ingreso_por_categoria.csv`.
 José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
 
 Luis Esteban Ordoñez Erazo
+
+Edwar Gutierrez America 4 cali 0
